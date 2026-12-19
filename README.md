@@ -16,7 +16,7 @@ Download the latest Windows version from the Releases section.
 - Windows PC
 
 ## Version
-1.0
+2.0
 
 ## Developer
 Independent game developer.
